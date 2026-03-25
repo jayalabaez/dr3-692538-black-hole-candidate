@@ -1,0 +1,23 @@
+{
+  "M1": 1.16,
+  "M2_true": 9.08,
+  "L_primary": 20.0,
+  "Teff_primary": 6364,
+  "L_companion_hyp": 7059.0,
+  "Teff_companion_hyp": 20318.0,
+  "R_companion_hyp": 6.78,
+  "bolometric_ratio": 352.9491,
+  "band_flux_ratios": {
+    "G": 6133.294,
+    "BP": 9701.3916,
+    "RP": 4114.8462,
+    "J": 2387.1665,
+    "H": 1924.744,
+    "Ks": 1681.5406,
+    "W1": 1444.7242,
+    "W2": 1345.9394
+  },
+  "max_hidden_mass_Msun": 0.75,
+  "detection_threshold": 0.01,
+  "verdict": "LUMINOUS COMPANION EXCLUDED"
+}

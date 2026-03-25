@@ -1,0 +1,24 @@
+{
+  "solution_type": "AstroSpectroSB1",
+  "mass_type": "true (not minimum)",
+  "M2_catalog": 9.08,
+  "M1_best": 1.16,
+  "M1_sigma": 0.4,
+  "parallax_mas": 1.118,
+  "parallax_err_mas": 0.347,
+  "MC_draws": 500000,
+  "MC_valid": 500000,
+  "M2_median": 9.01,
+  "M2_68ci": [
+    8.0,
+    10.12
+  ],
+  "M2_90ci": [
+    7.38,
+    10.9
+  ],
+  "P_above_5Msun_percent": 100.0,
+  "P_above_NS_percent": 100.0,
+  "P_above_10Msun_percent": 18.5,
+  "semi_major_axis_AU": 2.98
+}

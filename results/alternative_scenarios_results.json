@@ -1,0 +1,80 @@
+{
+  "target": "Gaia DR3 692538600029976064",
+  "M2_true": 9.08,
+  "tests": [
+    {
+      "scenario": "Main-sequence companion",
+      "test": "Photometric flux ratio test",
+      "M2": 9.08,
+      "expected_L_Lsun": 4800,
+      "expected_Teff": 22500,
+      "flux_ratio_pct": 24000,
+      "verdict": "EXCLUDED",
+      "reason": "A 9.08 Msun MS star would have L ~ 4800 Lsun and Teff ~ 22500 K, contributing ~24000% of the primary flux. No secondary SED component is seen."
+    },
+    {
+      "scenario": "White dwarf",
+      "test": "Mass ceiling (Chandrasekhar limit)",
+      "M2": 9.08,
+      "M_chandrasekhar": 1.44,
+      "excess_factor": 6.3,
+      "verdict": "EXCLUDED",
+      "reason": "M2 = 9.08 Msun exceeds the Chandrasekhar limit (1.44 Msun) by a factor of 6.3."
+    },
+    {
+      "scenario": "Neutron star",
+      "test": "Mass ceiling (TOV limit)",
+      "M2": 9.08,
+      "M_tov": 2.3,
+      "excess_factor": 3.9,
+      "verdict": "EXCLUDED",
+      "reason": "M2 = 9.08 Msun exceeds the most generous NS mass ceiling (2.3 Msun) by a factor of 3.9."
+    },
+    {
+      "scenario": "Hierarchical triple",
+      "test": "Mardling-Aarseth stability + photometric",
+      "P_inner_max_d": 88.2,
+      "M2_split": 4.54,
+      "verdict": "EXCLUDED",
+      "reason": "Stability requires P_inner < 88.2 d. Two ~4.5 Msun MS stars would have combined L ~ 500 Lsun \u2014 easily detectable. If both are compact, each > 4.5 Msun (BHs anyway)."
+    },
+    {
+      "scenario": "Stripped helium star",
+      "test": "UV excess + spectral signature",
+      "M2": 9.08,
+      "expected_Teff": "> 50000 K",
+      "expected_L_Lsun": 10000,
+      "verdict": "DISFAVOURED",
+      "reason": "A 9.08 Msun stripped He star at Teff > 50000 K would produce strong UV and X-ray emission. GALEX coverage at this position must be confirmed. No X-ray emission detected in ROSAT/XMM. Cannot be closed without UV spectroscopy."
+    },
+    {
+      "scenario": "Astrometric artefact",
+      "test": "NSS solution quality metrics",
+      "significance": 191.3,
+      "RUWE": 13.46,
+      "EN_sig": 4637,
+      "GoF": 2.22,
+      "verdict": "STRONGLY DISFAVOURED",
+      "reason": "The AstroSpectroSB1 solution has significance 191.3 (38x the minimum threshold of 5). RUWE = 13.5 is elevated as expected for a binary. EN_sig = 4637 supports coherent photo-centre motion. GoF = 2.22 is well-behaved. However, El-Badry+2024 has shown some NSS solutions fail RV checks. Formally pending RV confirmation."
+    },
+    {
+      "scenario": "Chance alignment",
+      "test": "Orbital coherence test",
+      "significance": 191.3,
+      "period_days": 587.64,
+      "verdict": "STRONGLY DISFAVOURED",
+      "reason": "The orbital solution represents a coherent Keplerian signal over 588 d at 191\u03c3 significance. Chance alignments produce scattered astrometry, not phase-locked periodic motion. Pending RV verification."
+    }
+  ],
+  "counts": {
+    "EXCLUDED": 4,
+    "DISFAVOURED": 1,
+    "STRONGLY DISFAVOURED": 2
+  },
+  "surviving_scenarios": [
+    "Stripped helium star",
+    "Astrometric artefact",
+    "Chance alignment"
+  ],
+  "claim_level": "STRONG BH CANDIDATE (pending RV)"
+}

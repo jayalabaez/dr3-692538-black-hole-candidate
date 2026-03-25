@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite as below."
+title: "Gaia DR3 692538600029976064: A Strong Dormant Black Hole Candidate from Combined Astrometric-Spectroscopic Orbital Solution with an F-type Subgiant Primary"
+authors:
+  - family-names: Ayala-Baez
+    given-names: Joel
+    orcid: ""
+date-released: "2026-01-01"
+type: software
+license: MIT
+repository-code: "https://github.com/jayalabaez/dr3-692538-black-hole-candidate"
+keywords:
+  - black holes
+  - Gaia DR3
+  - astrometric binaries
+  - dormant black holes
+  - stellar-mass black holes
+  - AstroSpectroSB1

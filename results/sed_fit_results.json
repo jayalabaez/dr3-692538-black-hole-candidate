@@ -1,0 +1,35 @@
+{
+  "teff": 6364,
+  "logg": 3.8,
+  "bp_rp_obs": 0.661,
+  "bp_rp_intrinsic": 0.57,
+  "E_BP_RP": 0.091,
+  "A_G": 0.172,
+  "A_V": 0.218,
+  "M_G_raw": -0.408,
+  "M_G_corrected": -0.58,
+  "L_Lsun": 136.7,
+  "R_Rsun": 9.62,
+  "chi2_red_uncorrected": 25.5,
+  "chi2_red_dereddened": 14.09,
+  "bands": [
+    "G",
+    "BP",
+    "RP",
+    "J",
+    "H",
+    "Ks",
+    "W1",
+    "W2"
+  ],
+  "residuals_sigma": [
+    -4.35,
+    -1.51,
+    -3.89,
+    3.49,
+    4.39,
+    3.38,
+    2.27,
+    0.45
+  ]
+}
